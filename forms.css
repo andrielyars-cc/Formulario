@@ -1,0 +1,80 @@
+body{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(45deg,rgb(0, 0, 0),rgb(62, 0, 80),rgb(158, 0, 169));
+    height: 125vh;
+
+}
+
+h1{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 120px;
+    color: aliceblue;
+
+}
+
+.bloco{
+
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    background: linear-gradient(45deg,rgb(158, 0, 169),rgb(62, 0, 80),rgb(0, 0, 0));
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+form{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+input{
+
+    color: aliceblue;
+    width: 500px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    background: linear-gradient(45deg,rgb(204, 0, 255),rgb(116, 0, 118),rgb(249, 159, 255));
+
+}
+
+input::placeholder{
+
+    color: aliceblue;
+
+}
+
+button{
+
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgb(214, 66, 255);
+    color: aliceblue;
+    transition: 0.3s;
+
+}
+
+button:hover{
+
+    transform: scale(1.05);
+    background-color: darkmagenta;
+
+}
+
+
